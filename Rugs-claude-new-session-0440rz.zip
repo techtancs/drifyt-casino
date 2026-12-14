@@ -1,5 +1,0 @@
-unzip project.zip -d my-repo
-cd my-repo
-git init && git add . && git commit -m "Initial commit"
-git remote add origin https://github.com/user/repo.git
-git push -u origin main   
