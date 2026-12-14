@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="80%"><stop offset="0" stop-color="#1a2c3c"/><stop offset=".6" stop-color="#0b1521"/><stop offset="1" stop-color="#05090f"/></radialGradient>
+    <radialGradient id="gG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#00e78a" stop-opacity=".55"/><stop offset="1" stop-color="#00e78a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gR" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff4d6d" stop-opacity=".55"/><stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6ee7b7"/><stop offset=".45" stop-color="#00e78a"/><stop offset="1" stop-color="#047857"/></linearGradient>
+    <linearGradient id="cR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fda4af"/><stop offset=".45" stop-color="#ff4d6d"/><stop offset="1" stop-color="#9f1239"/></linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <g stroke="rgba(255,255,255,.05)" stroke-width="1"><path d="M0 90h300M0 160h300M0 230h300M0 300h300"/></g>
+  <circle cx="104" cy="176" r="105" fill="url(#gG)"/><circle cx="196" cy="206" r="105" fill="url(#gR)"/>
+  <g transform="translate(104 176)">
+    <rect x="-4" y="-110" width="8" height="220" rx="4" fill="#6ee7b7" opacity=".85"/>
+    <rect x="-34" y="-66" width="68" height="128" rx="14" fill="url(#cG)" stroke="rgba(255,255,255,.5)" stroke-width="2"/>
+    <rect x="-24" y="-56" width="14" height="108" rx="7" fill="rgba(255,255,255,.22)"/>
+  </g>
+  <g transform="translate(196 206)">
+    <rect x="-4" y="-102" width="8" height="206" rx="4" fill="#fda4af" opacity=".85"/>
+    <rect x="-34" y="-58" width="68" height="114" rx="14" fill="url(#cR)" stroke="rgba(255,255,255,.5)" stroke-width="2"/>
+    <rect x="-24" y="-48" width="14" height="94" rx="7" fill="rgba(255,255,255,.2)"/>
+  </g>
+  <g fill="#fff"><path d="M150 144l4 14 14 4-14 4-4 14-4-14-14-4 14-4z" opacity=".9"/></g>
+</svg>
