@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071e19"/><stop offset=".5" stop-color="#0d1824"/><stop offset="1" stop-color="#280b14"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#00e78a"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <rect x="0" y="0" width="300" height="122" fill="rgba(0,231,138,.12)"/>
+  <rect x="0" y="278" width="300" height="122" fill="rgba(255,77,109,.12)"/>
+  <path d="M0 122h300" stroke="#00e78a" stroke-width="2.5" stroke-dasharray="10 8" opacity=".85"/>
+  <path d="M0 278h300" stroke="#ff4d6d" stroke-width="2.5" stroke-dasharray="10 8" opacity=".85"/>
+  <path d="M0 200h300" stroke="rgba(255,255,255,.12)" stroke-width="1.5"/>
+  <path d="M10 200 L44 192 L72 216 L104 184 L134 222 L168 172 L202 186 L232 134 L264 88" fill="none" stroke="url(#line)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity=".85"/>
+  <path d="M10 200 L44 192 L72 216 L104 184 L134 222 L168 172 L202 186 L232 134 L264 88" fill="none" stroke="url(#line)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="264" cy="88" r="18" fill="#00e78a" opacity=".28"/>
+  <circle cx="264" cy="88" r="8" fill="#00e78a" stroke="#fff" stroke-width="2.5"/>
+</svg>
